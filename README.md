@@ -35,6 +35,18 @@ Retrieval-augmented generation (RAG) over local or GitHub repositories.
 
 `Python` `FastAPI` `LangChain` `LangGraph` `Qdrant` `Ollama` `Docker` `pytest`
 
+### [VeriFace](https://github.com/cba820/VeriFace): identity verification with faces and the Chilean ID card
+[![CI](https://github.com/cba820/VeriFace/actions/workflows/ci.yml/badge.svg)](https://github.com/cba820/VeriFace/actions/workflows/ci.yml)
+
+A kit that checks whether the person taking a selfie is the person on the ID card.
+- A **.NET 8** API detects faces with OpenCV DNN, compares selfie and ID photo using
+  **ArcFace** embeddings, and runs a passive **liveness** (anti-spoofing) check with ONNX
+  Runtime.
+- A **FastAPI + PaddleOCR** service reads the Chilean ID card: it straightens the photo,
+  extracts fields from templates, parses the MRZ and validates the RUT.
+
+`C#` `.NET 8` `OpenCV` `ONNX Runtime` `Python` `FastAPI` `PaddleOCR` `Docker`
+
 ### [PelotonPicks](https://github.com/cba820/PelotonPicks): cycling prediction game, deployed and used by friends
 [![CI](https://github.com/cba820/PelotonPicks/actions/workflows/ci.yml/badge.svg)](https://github.com/cba820/PelotonPicks/actions/workflows/ci.yml)
 
@@ -67,10 +79,13 @@ A **Flask** prediction game that a group of friends played during the 2026 Tour 
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logoColor=white)
 
-**AI / LLM:**
+**AI / ML:**
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)
+![PaddleOCR](https://img.shields.io/badge/PaddleOCR-0062B0?style=flat-square&logoColor=white)
 
 **DevOps:**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
