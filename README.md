@@ -35,8 +35,8 @@ Retrieval-augmented generation (RAG) over local or GitHub repositories.
 
 `Python` `FastAPI` `LangChain` `LangGraph` `Qdrant` `Ollama` `Docker` `pytest`
 
-### [La Vuelta Predictions](https://github.com/cba820/Tour-De-France-Apuestas): deployed and used by friends
-[![CI](https://github.com/cba820/Tour-De-France-Apuestas/actions/workflows/ci.yml/badge.svg)](https://github.com/cba820/Tour-De-France-Apuestas/actions/workflows/ci.yml)
+### [PelotonPicks](https://github.com/cba820/PelotonPicks): cycling prediction game, deployed and used by friends
+[![CI](https://github.com/cba820/PelotonPicks/actions/workflows/ci.yml/badge.svg)](https://github.com/cba820/PelotonPicks/actions/workflows/ci.yml)
 
 A **Flask** prediction game that a group of friends played during the 2026 Tour de France and La Vuelta.
 - Stage results are scraped automatically and scoring rules are configurable.
